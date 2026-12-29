@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة pywhispercpp للغة APL
 
 مكتبة pywhispercpp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pywhispercpp`.
